@@ -2,7 +2,7 @@
 
 > More than divination — a tool for self-reflection.
 
-**Live:** [lumina-oracle.com](https://lumina-oracle.com)
+**Status:** offline (it used to run at lumina-oracle.com). The newer Netlify version is [horo-site](https://github.com/tanakitto/horo-site).
 
 ---
 
